@@ -66,6 +66,9 @@
   <img alt="Notion" height="25" src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
   <img alt="GitHub Desktop" height="25" src="https://img.shields.io/badge/GitHub_Desktop-FF69B4?style=for-the-badge&logo=github&logoColor=white" />
   <img alt="Flask" height="25" src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img alt="Visual Studio Community" height="25" src="https://img.shields.io/badge/Visual_Studio_Community-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white" />
+  <img alt="Npgsql" height="25" src="https://img.shields.io/badge/Npgsql-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img alt="WPF" height="25" src="https://img.shields.io/badge/WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 </div>
 
 <br>
